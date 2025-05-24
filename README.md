@@ -1,12 +1,17 @@
-I'm a process expert working in the financial services industry and a data analysis enthusiast.  
+# Hi, I'm Donnie Minnick!
+I'm a seasoned process expert with 30 years in retirement services, currently driving enterprise transformation at Ascensus. As a member of our Transformation Office, I support leaders in identifying efficiencies, maximizing value delivery, and enabling scalable change.
 
-I'm interested in exploring how to use data analysis and data science in support of my continuous improvement work.  I've acquired a working knowledge of R and RStudio over the past several years through coursework at Coursera and self-study.
+I'm also pursuing a Master’s in Data Science, with a strong interest in bridging operational strategy and data analytics, especially through value stream analytics, data-driven assessments, and AI-powered insight generation.
 
-I'm currently working on learning how to deploy R packages on CRAN.  I built my first packages called fdistr, which makes it easy to generate frequency distribution tables.
+# What I'm Working On
+* Building R-based tools to accelerate exploratory data analysis and insight generation
+* Developing a modular EDA script framework for call center and operational datasets
+* Exploring LLMs to support customer experience analysis and business assessments
+* Prototyping transformation frameworks to measure ROI across transformation initiatives
+* Personal passion projects to deepen my skills as a practitioner.
 
-You can reach me at donnie.minnick@gmail.com.
+# My First R Package
+I developed fdistr, an R package that simplifies creating frequency distribution tables. It’s my first step toward CRAN deployment, and I’m excited to expand from here.
 
-<!---
-dtminnick/dtminnick is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Let's Connect
+Email me at [donnie.minnick@gmail.com](mailto:donnie.minnick@gmail.com) or find me [here](https://www.linkedin.com/in/donnieminnick/) on LinkedIn.
